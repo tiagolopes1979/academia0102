@@ -1,0 +1,145 @@
+:root{
+  --bg: #070a0f;
+  --panel: rgba(255,255,255,0.06);
+  --border: rgba(255,255,255,0.12);
+  --text: rgba(255,255,255,0.90);
+  --muted: rgba(255,255,255,0.60);
+
+  --red: #ff2d55;
+  --blue: #2b7cff;
+
+  --radius: 18px;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  font-family: "Inter", system-ui, -apple-system, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAV com blur */
+.nav-blur{
+  background: rgba(0,0,0,0.55) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* HERO com vermelho + azul */
+.hero{
+  background:
+    radial-gradient(900px 500px at 12% 10%, rgba(255, 45, 85, 0.35), transparent 60%),
+    radial-gradient(900px 500px at 90% 18%, rgba(43, 124, 255, 0.30), transparent 60%),
+    linear-gradient(180deg, #070a0f 0%, #0b1020 100%);
+}
+
+.glass{
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  backdrop-filter: blur(10px);
+}
+
+/* Badge do hero */
+.badge-glow{
+  background: rgba(255,45,85,0.15);
+  color: #ffd7df;
+  border: 1px solid rgba(255,45,85,0.25);
+}
+
+/* Botões */
+.btn-accent{
+  background: linear-gradient(135deg, var(--red), var(--blue));
+  border: none;
+  color: #fff;
+  font-weight: 700;
+}
+.btn-accent:hover{
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+/* Carousel */
+.carousel-img{
+  height: 420px;
+  object-fit: cover;
+}
+.carousel-inner{
+  border-radius: var(--radius);
+}
+
+/* Cards escuros */
+.card-dark{
+  background: var(--panel) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: var(--radius) !important;
+}
+
+.card-featured{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.35) !important;
+  border: 1px solid rgba(255,45,85,0.25) !important;
+}
+
+/* Painel soft */
+.panel-soft{
+  background: linear-gradient(135deg, rgba(255,45,85,0.12), rgba(43,124,255,0.10));
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: var(--radius);
+}
+
+/* borda suave */
+.border-soft{
+  border-color: rgba(255,255,255,0.12) !important;
+  border-radius: var(--radius);
+}
+
+/* Inputs dark */
+.form-dark{
+  background: rgba(0,0,0,0.35) !important;
+  border: 1px solid rgba(255,255,255,0.14) !important;
+  color: #fff !important;
+}
+.form-dark::placeholder{ color: rgba(255,255,255,0.55); }
+.form-dark:focus{
+  box-shadow: 0 0 0 .25rem rgba(43,124,255,0.20) !important;
+  border-color: rgba(43,124,255,0.60) !important;
+}
+
+/* Select dark */
+.select-dark{
+  background: rgba(0,0,0,0.35) !important;
+  border: 1px solid rgba(255,255,255,0.14) !important;
+  color: #fff !important;
+}
+.select-dark:focus{
+  box-shadow: 0 0 0 .25rem rgba(43,124,255,0.20) !important;
+  border-color: rgba(43,124,255,0.60) !important;
+}
+.select-dark option{
+  background: #070a0f;
+  color: #fff;
+}
+
+/* Cores de texto customizadas */
+.text-white-50{ color: rgba(255,255,255,0.50) !important; }
+.text-white-75{ color: rgba(255,255,255,0.75) !important; }
+
+/* Object fit */
+.object-fit-cover{ object-fit: cover; }
+
+/* Footer */
+.footer{
+  background: rgba(0,0,0,0.55);
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Responsividade extra */
+@media (max-width: 992px){
+  .card-featured{ transform: none; }
+}
+@media (max-width: 576px){
+  .carousel-img{ height: 260px; }
+  .hero .display-5{ font-size: 2rem; }
+}

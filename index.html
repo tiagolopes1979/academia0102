@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Academia Fitness Modern</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top nav-blur">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Fitness Modern</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div id="menu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#planos">Planos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#beneficios">Benefícios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+
+        
+        <a id="whatsTop" class="btn btn-accent ms-lg-3 mt-3 mt-lg-0"
+          href="https://wa.me/55SEU_NUMERO?text=Ol%C3%A1!%20Quero%20fazer%20minha%20matr%C3%ADcula%20na%20Fitness%20Modern."
+          target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header id="inicio" class="hero text-white">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="badge badge-glow mb-3">Treino • Saúde • Performance</span>
+
+          <h1 class="display-5 fw-bold lh-1">
+            Sua melhor versão começa aqui.
+          </h1>
+
+          <p class="lead mt-3 text-white-75">
+            Equipamentos modernos, acompanhamento profissional e um ambiente que te mantém consistente.
+          </p>
+
+          <div class="d-flex gap-2 mt-4 flex-wrap">
+            <a class="btn btn-accent btn-lg" href="#planos">Ver planos</a>
+            <a class="btn btn-outline-light btn-lg" href="#carousel">Conhecer a academia</a>
+          </div>
+
+          <div class="mt-4 d-flex gap-4 flex-wrap text-white-50 small">
+            <div><strong class="text-white">+20</strong> aparelhos</div>
+            <div><strong class="text-white">7 dias</strong> por semana</div>
+            <div><strong class="text-white">Treino</strong> assistido</div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="glass p-3 rounded-4 shadow-lg">
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
+              <img src="img/treino.jpg"
+                alt="Pessoa treinando" class="w-100 h-100 object-fit-cover" loading="lazy" />
+            </div>
+
+            <div class="mt-3 text-white-50 small">
+              * Imagens ilustrativas (Unsplash). Depois você pode trocar por fotos reais.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <section id="carousel" class="container my-5">
+  <div class="d-flex justify-content-between align-items-end mb-3">
+    <div>
+      <h2 class="fw-bold mb-1 text-white">Estrutura e ambiente</h2>
+      <p class="text-white-50 mb-0">Conheça um pouco do nosso espaço.</p>
+    </div>
+  </div>
+
+  <div id="carouselAcademia" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner rounded-4 shadow">
+
+      <div class="carousel-item active">
+  <img src="./img/academia.jpg"
+    class="d-block w-100 carousel-img"
+    alt="Academia 1"
+    loading="lazy"/>
+</div>
+
+      <div class="carousel-item">
+        <img src="./img/peso.jpg"
+          class="d-block w-100 carousel-img"
+          alt="Academia 2"
+          loading="lazy" />
+      </div>
+
+      <div class="carousel-item">
+        <img src="./img/mulher.jpg"
+          class="d-block w-100 carousel-img"
+          alt="Academia 3"
+          loading="lazy" />
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselAcademia" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselAcademia" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+</section>
+  
+  <section id="planos" class="container my-5">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold text-white">Planos</h2>
+      <p class="text-white-50">Escolha o plano ideal para sua rotina.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4 card-dark">
+          <div class="card-body p-4">
+            <h5 class="fw-bold text-white">Básico</h5>
+            <p class="text-white-50 small">Para começar com consistência.</p>
+            <div class="display-6 fw-bold text-white">R$ 79<span class="fs-6 text-white-50">/mês</span></div>
+            <ul class="mt-3 small text-white-50">
+              <li>Acesso em horário comercial</li>
+              <li>Treino livre</li>
+              <li>Avaliação mensal</li>
+            </ul>
+            <a class="btn btn-outline-light w-100 mt-3" href="#contato">Quero esse</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-lg border-0 rounded-4 card-dark card-featured">
+          <div class="card-body p-4">
+            <span class="badge bg-danger mb-2">Mais escolhido</span>
+            <h5 class="fw-bold text-white">Pro</h5>
+            <p class="text-white-50 small">O melhor custo-benefício.</p>
+            <div class="display-6 fw-bold text-white">R$ 119<span class="fs-6 text-white-50">/mês</span></div>
+            <ul class="mt-3 small text-white-50">
+              <li>Acesso livre todos os dias</li>
+              <li>Treino assistido</li>
+              <li>Avaliação quinzenal</li>
+            </ul>
+            <a class="btn btn-accent w-100 mt-3" href="#contato">Quero esse</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0 rounded-4 card-dark">
+          <div class="card-body p-4">
+            <h5 class="fw-bold text-white">Premium</h5>
+            <p class="text-white-50 small">Para evolução acelerada.</p>
+            <div class="display-6 fw-bold text-white">R$ 179<span class="fs-6 text-white-50">/mês</span></div>
+            <ul class="mt-3 small text-white-50">
+              <li>Personal 1x por semana</li>
+              <li>Plano de treino individual</li>
+              <li>Suporte por WhatsApp</li>
+            </ul>
+            <a class="btn btn-outline-light w-100 mt-3" href="#contato">Quero esse</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="beneficios" class="container my-5">
+    <div class="row g-4 align-items-stretch">
+      <div class="col-lg-5">
+        <div class="p-4 rounded-4 panel-soft h-100">
+          <h2 class="fw-bold text-white">Por que treinar aqui?</h2>
+          <p class="text-white-50 mb-0">
+            Estrutura, acompanhamento e motivação — para você não parar no meio do caminho.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="p-4 rounded-4 border border-soft h-100">
+              <h5 class="fw-bold mb-2 text-white">Treino inteligente</h5>
+              <p class="text-white-50 mb-0 small">Foco em resultado com segurança e progressão.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-4 rounded-4 border border-soft h-100">
+              <h5 class="fw-bold mb-2 text-white">Ambiente top</h5>
+              <p class="text-white-50 mb-0 small">Climatizado, limpo e com boa energia.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-4 rounded-4 border border-soft h-100">
+              <h5 class="fw-bold mb-2 text-white">Equipe presente</h5>
+              <p class="text-white-50 mb-0 small">Suporte e correção para você evoluir.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-4 rounded-4 border border-soft h-100">
+              <h5 class="fw-bold mb-2 text-white">Resultados reais</h5>
+              <p class="text-white-50 mb-0 small">Rotina simples, consistência e disciplina.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="contato" class="container my-5">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold text-white">Contato</h2>
+      <p class="text-white-50">Preencha e abra o WhatsApp com mensagem pronta.</p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-7">
+        <form class="p-4 rounded-4 shadow-sm border border-soft card-dark" id="formContato">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label text-white-50">Nome</label>
+              <input class="form-control form-dark" type="text" id="nome" placeholder="Seu nome" required />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label text-white-50">WhatsApp</label>
+              <input class="form-control form-dark" type="tel" id="whats" placeholder="(71) 99999-9999" required />
+            </div>
+            <div class="col-12">
+              <label for="objetivo" class="form-label text-white-50">
+                Objetivo
+              </label>
+
+              <select class="form-select select-dark" id="objetivo" required>
+                <option value="" disabled selected>
+                  Selecione seu objetivo
+                </option>
+                <option value="emagrecimento">Emagrecimento</option>
+                <option value="hipertrofia">Hipertrofia</option>
+                <option value="condicionamento">Condicionamento físico</option>
+                <option value="saude">Saúde / Bem-estar</option>
+              </select>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label text-white-50">Mensagem</label>
+              <textarea class="form-control form-dark" id="msg" rows="4" placeholder="Me conte sua meta..."
+                required></textarea>
+            </div>
+            <div class="col-12 d-grid">
+              <button class="btn btn-accent btn-lg" type="submit">Abrir WhatsApp</button>
+            </div>
+            <p class="text-white-50 small mb-0">
+              * Ao enviar, abrimos o WhatsApp com sua mensagem já montada.
+            </p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-white-50">© <span id="year"></span> Fitness Modern. Todos os direitos reservados.</div>
+      <div class="small text-white-50">Feito por <span class="text-white">Tiago Lopes</span> • Projeto de portfólio
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
